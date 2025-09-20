@@ -1,0 +1,107 @@
+.support-page-centered {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 0 32px 0;
+}
+
+.support-page-centered h2 {
+  color: #2355e6;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.support-form {
+  width: 100%;
+  max-width: 420px;
+  background: #f7fafc;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(79, 140, 255, 0.07);
+  padding: 28px 22px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 1rem;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 11px 13px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  resize: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #4f8cff;
+  outline: none;
+  box-shadow: 0 0 0 2px #a0e9fd55;
+}
+
+.support-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #2355e6 0%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.10);
+  letter-spacing: 0.5px;
+}
+
+.support-btn:hover {
+  background: linear-gradient(90deg, #4f8cff 0%, #2355e6 100%);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(79, 140, 255, 0.13);
+}
+
+.thank-you-message {
+  background: #f0fff4;
+  border: 1px solid #38a169;
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: center;
+  color: #2355e6;
+  max-width: 420px;
+  margin-top: 24px;
+  box-shadow: 0 2px 12px rgba(56, 161, 105, 0.08);
+}
+
+.thank-you-message h3 {
+  color: #38a169;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .support-form,
+  .thank-you-message {
+    max-width: 98vw;
+    padding: 18px 6px;
+  }
+}

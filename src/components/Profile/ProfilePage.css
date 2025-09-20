@@ -1,0 +1,280 @@
+.profile-page {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 36px 28px 28px 28px;
+  background: rgba(255,255,255,0.98);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(60, 60, 120, 0.13), 0 2px 8px rgba(79, 140, 255, 0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-page h2 {
+  color: #2355e6;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.user-info {
+  background: #f7fafc;
+  border-radius: 12px;
+  padding: 18px 20px;
+  width: 100%;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.06);
+  font-size: 1.08rem;
+  color: #2d3a4b;
+}
+
+.profile-page h3 {
+  color: #4f8cff;
+  font-size: 1.2rem;
+  margin: 18px 0 10px 0;
+  font-weight: 700;
+}
+
+.profile-page .input-container {
+  margin-bottom: 12px;
+}
+
+.profile-page button,
+.profile-page .button {
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #2355e6 0%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.10);
+  letter-spacing: 0.5px;
+}
+
+.profile-page button:hover,
+.profile-page .button:hover {
+  background: linear-gradient(90deg, #4f8cff 0%, #2355e6 100%);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(79, 140, 255, 0.13);
+}
+
+.profile-page p {
+  margin: 10px 0 0 0;
+  font-size: 1rem;
+  color: #e53e3e;
+  text-align: center;
+}
+
+.profile-page p.success {
+  color: #38a169;
+  background: #f0fff4;
+  border: 1px solid #38a169;
+  border-radius: 6px;
+  padding: 8px 0;
+}
+
+.profile-page p.error {
+  color: #e53e3e;
+  background: #fff0f0;
+  border: 1px solid #e53e3e;
+  border-radius: 6px;
+  padding: 8px 0;
+}
+
+.profile-page-fullwidth {
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 0 32px 0;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.profile-page-fullwidth h2 {
+  color: #2355e6;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+  margin-left: 24px;
+}
+
+.user-info-fullwidth {
+  background: #f7fafc;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+  font-size: 1.08rem;
+  color: #2d3a4b;
+  width: 100%;
+  max-width: 500px;
+  margin-left: 24px;
+}
+
+.profile-page-fullwidth h3 {
+  color: #4f8cff;
+  font-size: 1.2rem;
+  margin: 18px 0 10px 24px;
+  font-weight: 700;
+}
+
+.profile-page-fullwidth .input-container {
+  margin-bottom: 12px;
+  margin-left: 24px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.profile-page-fullwidth button,
+.profile-page-fullwidth .button {
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #2355e6 0%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.10);
+  letter-spacing: 0.5px;
+}
+
+.profile-page-fullwidth button:hover,
+.profile-page-fullwidth .button:hover {
+  background: linear-gradient(90deg, #4f8cff 0%, #2355e6 100%);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(79, 140, 255, 0.13);
+}
+
+.profile-page-fullwidth p.success {
+  color: #38a169;
+  background: #f0fff4;
+  border: 1px solid #38a169;
+  border-radius: 6px;
+  padding: 8px 0;
+  margin-left: 24px;
+}
+
+.profile-page-fullwidth p.error {
+  color: #e53e3e;
+  background: #fff0f0;
+  border: 1px solid #e53e3e;
+  border-radius: 6px;
+  padding: 8px 0;
+  margin-left: 24px;
+}
+
+.profile-page-fullwidth-centered {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 0 32px 0;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.profile-page-fullwidth-centered h2 {
+  color: #2355e6;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.profile-page-fullwidth-centered h3 {
+  color: #4f8cff;
+  font-size: 1.2rem;
+  margin: 18px 0 10px 0;
+  font-weight: 700;
+}
+
+.profile-page-fullwidth-centered .input-container {
+  margin-bottom: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.profile-page-fullwidth-centered button,
+.profile-page-fullwidth-centered .button {
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #2355e6 0%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.10);
+  letter-spacing: 0.5px;
+}
+
+.profile-page-fullwidth-centered button:hover,
+.profile-page-fullwidth-centered .button:hover {
+  background: linear-gradient(90deg, #4f8cff 0%, #2355e6 100%);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(79, 140, 255, 0.13);
+}
+
+.profile-page-fullwidth-centered p.success {
+  color: #38a169;
+  background: #f0fff4;
+  border: 1px solid #38a169;
+  border-radius: 6px;
+  padding: 8px 0;
+  margin-top: 10px;
+}
+
+.profile-page-fullwidth-centered p.error {
+  color: #e53e3e;
+  background: #fff0f0;
+  border: 1px solid #e53e3e;
+  border-radius: 6px;
+  padding: 8px 0;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .profile-page {
+    padding: 18px 4px 18px 4px;
+    max-width: 98vw;
+  }
+  .profile-page h2 {
+    font-size: 1.3rem;
+  }
+  .profile-page-fullwidth h2,
+  .profile-page-fullwidth h3,
+  .user-info-fullwidth,
+  .profile-page-fullwidth .input-container,
+  .profile-page-fullwidth p.success,
+  .profile-page-fullwidth p.error {
+    margin-left: 8px;
+    max-width: 98vw;
+  }
+  .profile-page-fullwidth-centered h2,
+  .profile-page-fullwidth-centered h3,
+  .user-info-fullwidth,
+  .profile-page-fullwidth-centered .input-container,
+  .profile-page-fullwidth-centered p.success,
+  .profile-page-fullwidth-centered p.error {
+    max-width: 98vw;
+  }
+}
