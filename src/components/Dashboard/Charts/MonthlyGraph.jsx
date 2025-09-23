@@ -48,7 +48,7 @@ const MonthlyGraph = () => {
 
   return (
     <div>
-      <h2>Monthly Sales Performance</h2>
+      <h2>Bandwidth Utilization</h2>
       <Line data={data} options={options} />
     </div>
   );
