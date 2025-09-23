@@ -47,7 +47,7 @@ const SalesPerformanceChart = () => {
 
   return (
     <div>
-      <h2>Sales Performance</h2>
+      <h2>Server Performance</h2>
       <Bar data={data} options={options} />
     </div>
   );
